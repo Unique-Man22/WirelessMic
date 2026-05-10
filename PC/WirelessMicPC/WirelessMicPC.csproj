@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <ApplicationIcon />
+    <AssemblyName>WirelessMicPC</AssemblyName>
+    <RootNamespace>WirelessMicPC</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- NAudio 1.10.0：必须使用此版本，兼容 1.x API -->
+    <PackageReference Include="NAudio" Version="1.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- ADB 工具链：打包到输出目录，实现零环境依赖 -->
+    <None Include="Tools\Adb\**" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

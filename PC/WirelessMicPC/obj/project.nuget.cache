@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Cpv87/er26Q=",
+  "success": true,
+  "projectFilePath": "E:\\CluadeCodeTest\\PC\\WirelessMicPC\\WirelessMicPC.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\33757\\.nuget\\packages\\naudio\\1.10.0\\naudio.1.10.0.nupkg.sha512",
+    "C:\\Users\\33757\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.7\\microsoft.netcore.app.runtime.win-x64.10.0.7.nupkg.sha512",
+    "C:\\Users\\33757\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.7\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.7.nupkg.sha512",
+    "C:\\Users\\33757\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.7\\microsoft.aspnetcore.app.runtime.win-x64.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

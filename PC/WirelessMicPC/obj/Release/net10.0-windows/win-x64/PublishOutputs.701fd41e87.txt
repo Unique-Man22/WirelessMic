@@ -1,0 +1,5 @@
+E:\CluadeCodeTest\PC\WirelessMicPC\bin\Release\net10.0-windows\win-x64\publish\WirelessMicPC.pdb
+E:\CluadeCodeTest\PC\WirelessMicPC\bin\Release\net10.0-windows\win-x64\publish\Tools\Adb\adb.exe
+E:\CluadeCodeTest\PC\WirelessMicPC\bin\Release\net10.0-windows\win-x64\publish\Tools\Adb\AdbWinApi.dll
+E:\CluadeCodeTest\PC\WirelessMicPC\bin\Release\net10.0-windows\win-x64\publish\Tools\Adb\AdbWinUsbApi.dll
+E:\CluadeCodeTest\PC\WirelessMicPC\bin\Release\net10.0-windows\win-x64\publish\WirelessMicPC.exe

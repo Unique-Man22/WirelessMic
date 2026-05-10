@@ -72,7 +72,7 @@ Wireless Mic 是一款开源的 Android 无线麦克风应用，可将您的 And
 #### 1. 克隆仓库
 
 ```bash
-git clone github.com:Unique-Man22/WirelessMic.git
+git clone https://github.com/Unique-Man22/WirelessMic.git
 cd "WirelessMic/Android studio/Microphone"
 ```
 

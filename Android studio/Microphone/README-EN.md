@@ -72,7 +72,7 @@ Suitable for live streaming, remote meetings, voice recording, and more.
 #### 1. Clone the Repository
 
 ```bash
-git clone github.com:Unique-Man22/WirelessMic.git
+git clone https://github.com/Unique-Man22/WirelessMic.git
 cd "WirelessMic/Android studio/Microphone"
 ```
 
